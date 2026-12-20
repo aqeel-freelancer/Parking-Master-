@@ -1,0 +1,6 @@
+{
+  "name": "REAL PARKING SIMULATOR 4K",
+  "description": "360-degree multi-angle 4K car parking simulator featuring 500 playable levels, 15 realistic vehicles, 10 photorealistic environments, interior dashboard camera, and full customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
